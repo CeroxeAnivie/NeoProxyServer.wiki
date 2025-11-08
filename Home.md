@@ -10,27 +10,27 @@
 
 以下是您最常需要的文档，涵盖了从基础操作到问题排查的全部内容。
 
-### 🚀 [快速开始](../README.md#-快速开始)
+### 🚀 [快速开始](../blob/master/README.MD#-快速开始)
 
 > **新用户？从这里开始。** 了解如何构建、配置和运行您的第一个服务端，并让客户端成功连接。
 >
-> ![推荐](https://img.shields.io/badge/推荐-新手-green) **[立即开始 →](../README.md#-快速开始)**
+> ![推荐](https://img.shields.io/badge/推荐-新手-green) **[立即开始 →](../blob/master/README.MD#-快速开始)**
 
 ---
 
-### 📋 [控制台命令参考](Console-Commands-Reference)
+### 📋 [控制台命令参考](命令详解)
 
 > **管理服务端的瑞士军刀。** 所有可用控制台命令的完整列表和详细用法。管理密钥、封禁IP、查看客户端状态，尽在掌握。
 >
-> ![核心](https://img.shields.io/badge/核心-文档-blue) **[查看命令 →](Console-Commands-Reference)**
+> ![核心](https://img.shields.io/badge/核心-文档-blue) **[查看命令 →](命令详解)**
 
 ---
 
-### 🛠️ [故障排除指南](Troubleshooting)
+### 🛠️ [故障排除指南](常见问题)
 
 > **遇到问题？我们随时提供帮助。** 查找常见问题的解决方案、学习调试技巧，并快速恢复服务运行。
 >
-> ![必备](https://img.shields.io/badge/必备-工具-orange) **[开始排查 →](Troubleshooting)**
+> ![必备](https://img.shields.io/badge/必备-工具-orange) **[开始排查 →](常见问题)**
 
 ---
 
